@@ -1,0 +1,21 @@
+docs/next/README.md
+  s_4ebf603a4d0e55::t_446106a67c933a 28-33
+docs/next/website/src/content/docs/install.mdx
+  s_4ebf603a4d0e55::t_446106a67c933a 18-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.1",
+  "base_commit_sha": "edd9f4895ecf243ffaddfac18e959ffb52127f0c",
+  "prompts": {},
+  "sessions": {
+    "s_4ebf603a4d0e55": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019e5f47-019a-7752-a3e3-06b7298861e9",
+        "model": "gpt-5.5"
+      },
+      "human_author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
